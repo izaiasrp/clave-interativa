@@ -1,0 +1,25 @@
+{
+  "name": "Clave Interativa",
+  "short_name": "Clave",
+  "description": "Educação Musical Interativa — Harmonia e Bateria",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050D14",
+  "theme_color": "#050D14",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
